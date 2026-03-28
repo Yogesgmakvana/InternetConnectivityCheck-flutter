@@ -1,6 +1,8 @@
 # InternetConnectivityCheck-flutter
 
 
+use package => internet_connection_checker_plus
+
 //varible that store if interneet is connected true not connected false
 bool hasInternet = true;
 
